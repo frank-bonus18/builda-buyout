@@ -1,12 +1,12 @@
 {
  "versions": [
   {
-   "file": "v_88d8db07.bin",
-   "salt": "1K6QP1igspXcfBfro/LUMA==",
-   "iv": "L3rb4sSgWL/UBTqa",
+   "file": "v_9a95dc3a.bin",
+   "salt": "kDLbtpRKLrPIm8H/2EI9vA==",
+   "iv": "iCeB/eYavPbInxOG",
    "it": 150000,
    "z": 1
   }
  ],
- "updated": "2026-12-27 10:08:27"
+ "updated": "2026-12-27 10:14:21"
 }
